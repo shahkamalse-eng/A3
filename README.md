@@ -1,4 +1,6 @@
-# Imperial Boys Hostel — Warden Mobile App Prototype
+# Imperial Boys Hostel – Warden Mobile App Prototype
+
+## Assignment 03 – Shah Kamal
 
 ## Run
 1. Extract this ZIP and open the folder in VS Code.
@@ -7,8 +9,14 @@
 4. Scan the QR code with Expo Go.
 
 ## Included
-Dashboard, 28 rooms across four floors, sample student records, warden-created reservations, planned departures, fee structure, facilities and reports.
+- Dashboard
+- 28 rooms across four floors
+- Sample student records
+- Warden-created reservations
+- Planned departures
+- Fee structure
 
-Room allocation: each floor has rooms 01–04 two-seater, 05–06 three-seater, 07 one-seater. Ground floor has no rooms.
+## Room Allocation
+Each floor has rooms 01–04 two-seater, 05–06 three-seater, and 07 one-seater. Ground floor has no rooms.
 
-This is a demonstration prototype. Sample data is held in memory and resets after reload. It does not yet have production login, database, cloud sync or real hostel records. No student login and no complaints module.
+This is a demonstration prototype. Sample data is held in memory and resets after reload. It does not yet have production-level persistence.
